@@ -6,6 +6,22 @@ Now that we’ve discussed more about object oriented design philosophies and te
 * [GitHub Repo](https://github.com/learn-co-curriculum/oop-p2-cash-register-lab)
 * [Python Classes](https://docs.python.org/3/tutorial/classes.html)
 
+## Cash Register
+
+`CashRegister` tracks item transactions, maintains the running total, applies a percentage discount, and can void the most recent item transaction. The discount defaults to `0` and must be an integer from `0` through `100`.
+
+```python
+from lib.cash_register import CashRegister
+
+register = CashRegister(discount=20)
+register.add_item("notebook", 5.00, quantity=2)
+register.apply_discount()
+print(register.total)  # 8.0
+register.void_last_transaction()
+```
+
+Each transaction is recorded in `previous_transactions`, and `items` contains one entry for each purchased unit.
+
 ## Instructions
 
 ### Set Up
